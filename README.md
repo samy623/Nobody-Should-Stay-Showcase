@@ -1,8 +1,8 @@
-# Nobody Should Stay Alone
+# Nobody Should Stay
 
-*[Version française](https://github.com/samy623/Nobody-Should-Stay-Alone-Vitrine)*
+*[Version française](https://github.com/samy623/Nobody-Should-Stay-Vitrine)*
 
-![Nobody Should Stay Alone](https://samy623.github.io/assets/jeu/banniere.jpg)
+![Nobody Should Stay](https://samy623.github.io/assets/jeu/banniere.jpg?v=2)
 
 **1993. Ray goes down alone, at night, into the abandoned offices of Aldren. The power is out, and only one area can be lit at a time.**
 
